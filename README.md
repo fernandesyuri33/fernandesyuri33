@@ -1,4 +1,4 @@
-# Oi, eu sou o Yuri 👋
+# Oi, eu sou o Yuri!
 
 DevOps sênior e vibecoder em formação. Orgulhosamente fundador e desenvolvedor do **[nyxNI](https://nyxni.com)**.
 
