@@ -20,3 +20,5 @@ Plataforma de atendimento por chat com IA para empresas: widget embutível no si
 ### 📫 Onde me achar
 
 - 🌐 [nyxni.com](https://nyxni.com)
+- 🏠 [fernandesyuri33.github.io](https://fernandesyuri33.github.io)
+- 💼 [LinkedIn](https://www.linkedin.com/in/fernandesyuri/)
